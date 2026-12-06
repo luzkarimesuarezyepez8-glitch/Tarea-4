@@ -2,7 +2,7 @@
 Dashboard interactivo – Rotación de personal (IBM HR Analytics)
 Tarea 4 – Comunicación de resultados mediante dashboard interactivo
 Curso: Programación para el Análisis de Datos (203008069) – UNAD
-Estudiante: Luz Karime Suárez Yepez | Grupo 04 | Tutor: Edwin Alejandro Moreno
+Estudiante: Luz Karime Suárez Yepez | Grupo 04 | Tutor: Gerardo Avendaño
 
 El dashboard NO es un análisis nuevo: comunica, de forma interactiva y para una
 audiencia gerencial no técnica, el EDA realizado en la Tarea 3 con el mismo dataset.
@@ -759,15 +759,15 @@ with tab3:
         {"Pregunta": "¿Ganan distinto quienes se van y quienes se quedan?",
          "Prueba": "t de Welch", "Variable": T3_TTEST["variable"],
          "Estadístico": f"t = {fmt_num(T3_TTEST['t'], 4)}", "Valor p": T3_TTEST["p_texto"],
-         "Conclusión": "Sí, diferencia real"},
+         "Conclusión": "Evidencia de diferencia"},
         {"Pregunta": "¿Las horas extras se relacionan con irse?",
          "Prueba": "Chi-cuadrado", "Variable": T3_CHI2[0]["variable"],
          "Estadístico": f"χ² = {fmt_num(T3_CHI2[0]['chi2'], 2)} (gl = {T3_CHI2[0]['gl']})",
-         "Valor p": T3_CHI2[0]["p_texto"], "Conclusión": "Sí, relación real"},
+         "Valor p": T3_CHI2[0]["p_texto"], "Conclusión": "Evidencia de asociación"},
         {"Pregunta": "¿El departamento se relaciona con irse?",
          "Prueba": "Chi-cuadrado", "Variable": T3_CHI2[1]["variable"],
          "Estadístico": f"χ² = {fmt_num(T3_CHI2[1]['chi2'], 2)} (gl = {T3_CHI2[1]['gl']})",
-         "Valor p": T3_CHI2[1]["p_texto"], "Conclusión": "Sí, relación real"},
+         "Valor p": T3_CHI2[1]["p_texto"], "Conclusión": "Evidencia de asociación"},
     ])
     st.table(tests.set_index("Pregunta"))
     v1, v2 = st.columns([1, 1])
@@ -778,11 +778,9 @@ with tab3:
 
 - **Salario:** quienes se fueron ganaban en promedio **USD {fmt_num(T3_TTEST['media_yes'], 2)}** al mes y
   quienes se quedaron **USD {fmt_num(T3_TTEST['media_no'], 2)}**: unos USD
-  {fmt_num(T3_TTEST['media_no'] - T3_TTEST['media_yes'])} menos (cerca de 30 %). La probabilidad de ver una
-  diferencia así solo por azar es prácticamente nula.
-- **Horas extras:** la relación entre hacer horas extras y renunciar es la más fuerte de las tres
-  pruebas; no es una coincidencia.
-- **Departamento:** también hay relación, aunque más moderada que la de horas extras.
+  {fmt_num(T3_TTEST['media_no'] - T3_TTEST['media_yes'])} menos (cerca de 30 %). Si no hubiera diferencia entre los grupos, un resultado al menos tan extremo sería muy poco probable bajo los supuestos de la prueba.
+- **Horas extras:** los datos aportan evidencia de una asociación entre hacer horas extras y dejar la empresa.
+- **Departamento:** también se observa evidencia de asociación.
 
 **Lo que estas pruebas NO dicen:** no demuestran que el salario o las horas extras *causen* la renuncia.
 El salario va de la mano con el nivel del cargo, la edad y la experiencia, que también influyen.
@@ -879,6 +877,8 @@ si dejaron o no la organización. El objetivo fue entender **quiénes se van y e
 4. **Ventas concentra el problema:** {fmt_pct(role_rates.loc['Sales Representative', 'Tasa'])} de los
    Representantes de ventas se fue, y el departamento de Ventas rota {fmt_pct(dept_rates['Sales'])}.
 5. Los empleados **solteros, jóvenes y con baja satisfacción** o mal equilibrio vida-trabajo también se van más.
+
+Los ingresos suelen ser mayores en los cargos de mayor nivel. Para revisar si el salario se relaciona con la salida de empleados, conviene comparar personas con responsabilidades similares. Esto orienta una revisión salarial, pero no demuestra que aumentar el sueldo evite las salidas.
 
 **¿Qué significa?** La rotación no se reparte al azar: se concentra en personas recién llegadas, en
 cargos de entrada con salarios bajos y en quienes trabajan más horas de las previstas. Son grupos que
