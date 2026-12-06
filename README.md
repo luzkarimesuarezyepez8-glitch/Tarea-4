@@ -111,8 +111,8 @@ Python · Streamlit · Plotly · pandas · NumPy · CSS
 - **Estudiante:** Luz Karime Suárez Yepez
 - **Grupo:** 04
 - **Curso:** Programación para el Análisis de Datos (código 203008069)
-- **Tutor:** Edwin Alejandro Moreno
+- **Tutor:** Gerardo Avendaño
 - **Universidad:** Universidad Nacional Abierta y a Distancia – UNAD, Escuela de Ciencias Básicas, Tecnología e Ingeniería (ECBTI)
-- **Fecha:** diciembre de 2026
+- **Fecha:**  4 de diciembre de 2026
 
 **Fuente de datos:** pavansubhasht. (s. f.). *IBM HR Analytics Employee Attrition & Performance* [Conjunto de datos]. Kaggle. https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
