@@ -963,7 +963,7 @@ su efecto.
 
 st.markdown(
     "<div class='footer'>Luz Karime Suárez Yepez · Grupo 04 · Programación para el Análisis de Datos (203008069) · "
-    "Universidad Nacional Abierta y a Distancia (UNAD) · Tutor: Edwin Alejandro Moreno · Diciembre de 2026<br>"
+    "Universidad Nacional Abierta y a Distancia (UNAD) · Tutor: Gerardo Avendaño · Diciembre de 2026<br>"
     "Fuente: IBM HR Analytics Employee Attrition &amp; Performance (Kaggle) · datos ficticios con fines educativos</div>",
     unsafe_allow_html=True,
 )
