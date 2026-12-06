@@ -1,9 +1,9 @@
 # 📊 ¿Por qué se van nuestros empleados? Dashboard de rotación de personal (IBM HR Analytics)
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://URL-DE-TU-APP.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://luzkarimesuarezyepez8-glitch-tarea-4-app-glx4yx.streamlit.app/)
 
 **Dashboard publicado:**https://luzkarimesuarezyepez8-glitch-tarea-4-app-glx4yx.streamlit.app/ 
-**Repositorio:(https://luzkarimesuarezyepez8-glitch-tarea-4-app-glx4yx.streamlit.app/)
+**Repositorio:** https://github.com/luzkarimesuarezyepez8-glitch/Tarea-4
 
 ---
 
@@ -74,8 +74,8 @@ Si una combinación de filtros no deja registros, el dashboard muestra un aviso 
 1. Instalar **Python 3.10 o superior** (https://www.python.org/downloads/).
 2. Clonar el repositorio y entrar a la carpeta:
    ```bash
-   git clone https://github.com/USUARIO/NOMBRE-REPOSITORIO.git
-   cd NOMBRE-REPOSITORIO
+   git clone https://github.com/luzkarimesuarezyepez8-glitch/Tarea-4.git
+   cd Tarea-4
    ```
 3. (Opcional, recomendado) Crear y activar un entorno virtual:
    ```bash
