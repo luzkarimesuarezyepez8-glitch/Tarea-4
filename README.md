@@ -2,8 +2,8 @@
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://URL-DE-TU-APP.streamlit.app)
 
-**Dashboard publicado:**(https://luzkarimesuarezyepez8-glitch-tarea-4-app-glx4yx.streamlit.app/)
-**Repositorio: https://github.com/luzkarimesuarezyepez8-glitch/Tarea-4
+**Dashboard publicado:**https://luzkarimesuarezyepez8-glitch-tarea-4-app-glx4yx.streamlit.app/ 
+**Repositorio:(https://luzkarimesuarezyepez8-glitch-tarea-4-app-glx4yx.streamlit.app/)
 
 ---
 
